@@ -3,9 +3,9 @@ Help Desk ticket management – A responsive React frontend for managing tickets
 
 # How to run the project
 Follow these steps to set up the frontend locally:
-1. Clone the repository
+1. Clone the repository.
 2. Navigate to the project directory:
-- cd ticket-dashboard-frontend
+- cd technical-test-frontend
 3. Install dependencies:
 - npm install
 - npm install tailwindcss @tailwindcss/vite
